@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>ABC Public School</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background: #f5f7fb;
+            color: #222;
+        }
+
+        header {
+            background: #123c69;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+
+        header h1 {
+            font-size: 30px;
+        }
+
+        header p {
+            margin-top: 8px;
+        }
+
+        nav {
+            background: #0b2948;
+            padding: 12px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 12px;
+            font-weight: bold;
+        }
+
+        .hero {
+            background: linear-gradient(
+                rgba(18, 60, 105, 0.8),
+                rgba(18, 60, 105, 0.8)
+            ),
+            url("https://images.unsplash.com/photo-1580582932707-520aed937b7b");
+            background-size: cover;
+            background-position: center;
+            color: white;
+            text-align: center;
+            padding: 100px 20px;
+        }
+
+        .hero h2 {
+            font-size: 40px;
+            margin-bottom: 15px;
+        }
+
+        .hero p {
+            font-size: 18px;
+            margin-bottom: 25px;
+        }
+
+        .btn {
+            display: inline-block;
+            background: #ffcc00;
+            color: #111;
+            padding: 12px 25px;
+            text-decoration: none;
+            border-radius: 6px;
+            font-weight: bold;
+        }
+
+        section {
+            padding: 50px 20px;
+            text-align: center;
+        }
+
+        section h2 {
+            color: #123c69;
+            margin-bottom: 25px;
+            font-size: 30px;
+        }
+
+        .cards {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        .card {
+            background: white;
+            width: 280px;
+            padding: 25px;
+            border-radius: 10px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+        }
+
+        .card h3 {
+            color: #123c69;
+            margin-bottom: 12px;
+        }
+
+        .about {
+            background: white;
+        }
+
+        .contact {
+            background: #eaf1f8;
+        }
+
+        footer {
+            background: #0b2948;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        @media (max-width: 600px) {
+            header h1 {
+                font-size: 24px;
+            }
+
+            nav a {
+                margin: 0 5px;
+                font-size: 14px;
+            }
+
+            .hero h2 {
+                font-size: 30px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>ABC Public School</h1>
+        <p>Education • Discipline • Excellence</p>
+    </header>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#facilities">Facilities</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <section class="hero" id="home">
+        <h2>Welcome to ABC Public School</h2>
+        <p>Building bright minds for a better future.</p>
+        <a href="#about" class="btn">Explore More</a>
+    </section>
+
+    <section class="about" id="about">
+        <h2>About Our School</h2>
+        <p>
+            ABC Public School is committed to providing quality education,
+            developing confidence, creativity and strong values in students.
+        </p>
+    </section>
+
+    <section id="facilities">
+        <h2>Our Facilities</h2>
+
+        <div class="cards">
+
+            <div class="card">
+                <h3>📚 Smart Classes</h3>
+                <p>Modern classrooms with digital learning facilities.</p>
+            </div>
+
+            <div class="card">
+                <h3>🔬 Science Labs</h3>
+                <p>Well-equipped laboratories for practical learning.</p>
+            </div>
+
+            <div class="card">
+                <h3>⚽ Sports</h3>
+                <p>Excellent sports facilities for physical development.</p>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="contact" id="contact">
+        <h2>Contact Us</h2>
+
+        <p>📍 Uttar Pradesh, India</p>
+        <p>📞 +91 98765 43210</p>
+        <p>✉️ abcpublicschool@gmail.com</p>
+    </section>
+
+    <footer>
+        <p>© 2026 ABC Public School. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
